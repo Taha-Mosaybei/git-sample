@@ -1,0 +1,18 @@
+Hello Im taha
+
+&#x20;i wanna start this project of git
+
+this happens in gui
+jnsdlfjnsjnfgbsj l
+jefjklse.f jse f.j
+knwelfkwleknf flje ]lkenfle fljwef
+lweknflnke
+f;wkenfl nw
+lf ewkfn;l
+f;elwmkf;lwe;lf;lewmf;l
+n;fkenf;n
+;ewfnk;wekn
+;fn;weonf
+
+
+This is change in clI
