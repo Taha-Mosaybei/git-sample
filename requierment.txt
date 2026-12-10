@@ -1,0 +1,7 @@
+numpy ... 1.2.1
+
+matplotlib ... 3.2.1
+
+pandas ... 3.4.2
+
+
