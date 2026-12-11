@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 Hello Im taha
 ////////////////////////////////////////////////////
+;lsemf;mlse;lmf'l,ef
 
          HELLo
 
@@ -29,4 +30,8 @@ GOODBYE
 This is change in clI
 =======
  
+<<<<<<< HEAD
 >>>>>>> e7bdcc70c94af44af5561d4b3ba600b0e747a2a2
+=======
+;ler,;ltgl;'er,'l,tge;r'l
+>>>>>>> 1f6e999a2e8b251d126a0b528541efda81bdf62d
